@@ -10,7 +10,7 @@
 - Python
 - Machine Learning
 - Data Science
-- Verilog
+  
 
 ### Technical Skills
 - Languages: C++, Python, C,Verilog
